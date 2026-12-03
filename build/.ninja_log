@@ -1,0 +1,20 @@
+# ninja log v7
+45	108	8179416674581082	C:/dev/OpernCv/build/CMakeFiles/cmake.verify_globs	66797cdf3b6f2cc7
+142	13496	8179416675542232	CMakeFiles/app.dir/src/app.cpp.obj	464e9094ec4853bf
+13505	14143	8179416809197212	app.exe	798cf9129bf093d
+37	119	8179417935823005	C:/dev/OpernCv/build/CMakeFiles/cmake.verify_globs	66797cdf3b6f2cc7
+137	3448	8179417936827704	CMakeFiles/app.dir/src/app.cpp.obj	464e9094ec4853bf
+3449	3967	8179417969951723	app.exe	798cf9129bf093d
+24	94	8179419244108850	C:/dev/OpernCv/build/CMakeFiles/cmake.verify_globs	66797cdf3b6f2cc7
+111	3615	8179419244997926	CMakeFiles/app.dir/src/app.cpp.obj	464e9094ec4853bf
+3620	4150	8179419280062048	app.exe	798cf9129bf093d
+60	133	8179457813743347	C:/dev/OpernCv/build/CMakeFiles/cmake.verify_globs	66797cdf3b6f2cc7
+209	11124	8179457815236428	CMakeFiles/app.dir/src/app.cpp.obj	464e9094ec4853bf
+21	89	8179458242484622	C:/dev/OpernCv/build/CMakeFiles/cmake.verify_globs	66797cdf3b6f2cc7
+101	3733	8179458243283869	CMakeFiles/app.dir/src/app.cpp.obj	464e9094ec4853bf
+3736	6543	8179458279646650	app.exe	798cf9129bf093d
+20	89	8179458671122245	C:/dev/OpernCv/build/CMakeFiles/cmake.verify_globs	66797cdf3b6f2cc7
+101	4287	8179458671938196	CMakeFiles/app.dir/src/app.cpp.obj	464e9094ec4853bf
+23	73	8179458868474223	C:/dev/OpernCv/build/CMakeFiles/cmake.verify_globs	66797cdf3b6f2cc7
+84	3388	8179458869084369	CMakeFiles/app.dir/src/app.cpp.obj	464e9094ec4853bf
+3389	3796	8179458902141632	app.exe	798cf9129bf093d
