@@ -1,0 +1,27 @@
+# ninja log v7
+17	78	8180236733970782	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+112	4554	8180235694454803	CMakeFiles/app.dir/src/app.cpp.obj	c1fccb30267e5591
+4555	4942	8180235738847282	app.exe	9cda1566f654871d
+26	92	8180237264972989	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+14	83	8180237707668039	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+17	80	8180237986857787	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+102	3041	8180237987693814	CMakeFiles/app.dir/src/app.cpp.obj	c1fccb30267e5591
+3044	3560	8180238017200776	app.exe	9cda1566f654871d
+28	95	8180238915270760	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+15	74	8180239037052525	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+14	76	8180239212491816	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+47	116	8180309082891040	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+132	7110	8180309083850776	CMakeFiles/app.dir/src/app.cpp.obj	c1fccb30267e5591
+7111	8098	8180309153536193	app.exe	9cda1566f654871d
+63	124	8182045965232882	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+203	7765	8182045966638983	CMakeFiles/app.dir/src/app.cpp.obj	c1fccb30267e5591
+27	236	8182046535978303	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+13	71	8182046757770407	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+84	3737	8182046758487083	CMakeFiles/app.dir/src/app.cpp.obj	c1fccb30267e5591
+3738	4864	8182046795029429	app.exe	9cda1566f654871d
+22	72	8182046978246956	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+84	2565	8182046978870739	CMakeFiles/app.dir/src/app.cpp.obj	c1fccb30267e5591
+2567	2877	8182047003687071	app.exe	9cda1566f654871d
+18	71	8182047258472241	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/build/CMakeFiles/cmake.verify_globs	14b6ecd847729d14
+82	2604	8182047259111693	CMakeFiles/app.dir/src/app.cpp.obj	c1fccb30267e5591
+2605	2926	8182047284335523	app.exe	9cda1566f654871d

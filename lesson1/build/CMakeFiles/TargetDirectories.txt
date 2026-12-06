@@ -1,0 +1,3 @@
+C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/lesson1/build/CMakeFiles/app.dir
+C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/lesson1/build/CMakeFiles/edit_cache.dir
+C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/lesson1/build/CMakeFiles/rebuild_cache.dir
