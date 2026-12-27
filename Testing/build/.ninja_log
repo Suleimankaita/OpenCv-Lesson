@@ -1,0 +1,48 @@
+# ninja log v7
+34	107	8200741261138211	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+142	337	8200741262225320	CMakeFiles/app.dir/src/app.cpp.obj	3562da2237349bf3
+29	97	8200741663714723	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+113	745	8200741664692099	CMakeFiles/app.dir/src/app.cpp.obj	3562da2237349bf3
+28	100	8200741857738339	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+119	5381	8200741858695810	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+26	84	8200742582635475	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+103	612	8200742583403396	CMakeFiles/app.dir/src/app.cpp.obj	3562da2237349bf3
+28	102	8200743012159002	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+120	2876	8200743013166308	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+34	108	8200743303253063	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+130	2468	8200743304210512	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+30	100	8200743830107562	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+119	2690	8200743831064991	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+34	239	8200744712434721	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+268	1030	8200744714638826	CMakeFiles/app.dir/src/app.cpp.obj	3562da2237349bf3
+259	3006	8200744714549053	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+3007	3309	8200744742015583	app.exe	ee5535bdd1e584c
+28	104	8200744883346990	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+140	1016	8200744884593678	CMakeFiles/app.dir/src/app.cpp.obj	3562da2237349bf3
+122	3335	8200744884384229	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+40	145	8200745172106635	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+176	371	8200745173492936	CMakeFiles/app.dir/src/app.cpp.obj	3562da2237349bf3
+163	2859	8200745173363272	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+2859	3186	8200745200271329	app.exe	ee5535bdd1e584c
+29	90	8200745927183499	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+107	2712	8200745927961423	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+2713	3070	8200745954021732	app.exe	ee5535bdd1e584c
+36	103	8200752389606512	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+21	82	8200753073375074	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+19	93	8200753522396331	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+21	108	8200753671786471	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+127	3380	8200753672833656	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+3383	4065	8200753705476993	app.exe	ee5535bdd1e584c
+28	104	8200753832140726	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+116	2894	8200753833008401	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+2895	3239	8200753860794090	app.exe	ee5535bdd1e584c
+29	94	8200760037932315	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+22	95	8200760319420344	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+19	89	8200760650474336	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+20	95	8200761045444138	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+20	95	8200761423680339	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+119	2691	8200761424667703	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+2705	3640	8200761450518547	app.exe	ee5535bdd1e584c
+29	91	8200764577217763	C:/Users/sulei/OneDrive/Desktop/dev/Learning Opencv/Testing/build/CMakeFiles/cmake.verify_globs	5d92c616856beabb
+105	2918	8200764577965797	CMakeFiles/app.dir/src/Test.cpp.obj	992c7dc7f7ed2987
+2919	3271	8200764606110480	app.exe	ee5535bdd1e584c
