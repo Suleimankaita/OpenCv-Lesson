@@ -1,0 +1,9 @@
+# ninja log v7
+29	96	8202443510028538	C:/dev/OpernCv/lesson3/build/CMakeFiles/cmake.verify_globs	66b81cc45cedded3
+164	2515	8202443173712986	CMakeFiles/app.dir/src/app.cpp.obj	f52f8ce1c0eee2ea
+112	2700	8202443510861653	CMakeFiles/app.dir/src/Blur.cpp.obj	7bfc3fe9e2f045fb
+2701	3346	8202443536739483	app.exe	914f6c79f7a5bd74
+21	102	8202464439131067	C:/dev/OpernCv/lesson3/build/CMakeFiles/cmake.verify_globs	66b81cc45cedded3
+124	2403	8202464440146497	CMakeFiles/app.dir/src/app.cpp.obj	7a107c5f054359ee
+117	4536	8202464440088005	CMakeFiles/app.dir/src/Blur.cpp.obj	9bea3fd25ea50dbd
+4536	4926	8202464484274126	app.exe	914f6c79f7a5bd74

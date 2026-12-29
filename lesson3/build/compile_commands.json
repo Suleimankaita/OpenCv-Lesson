@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/dev/OpernCv/lesson3/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/dev/OpernCv/lesson3/Includes -isystem C:/msys64/mingw64/include/opencv4 -std=c++17 -o CMakeFiles\\app.dir\\src\\Blur.cpp.obj -c C:\\dev\\OpernCv\\lesson3\\src\\Blur.cpp",
+  "file": "C:/dev/OpernCv/lesson3/src/Blur.cpp",
+  "output": "C:/dev/OpernCv/lesson3/build/CMakeFiles/app.dir/src/Blur.cpp.obj"
+},
+{
+  "directory": "C:/dev/OpernCv/lesson3/build",
+  "command": "C:\\msys64\\mingw64\\bin\\c++.exe -IC:/dev/OpernCv/lesson3/Includes -isystem C:/msys64/mingw64/include/opencv4 -std=c++17 -o CMakeFiles\\app.dir\\src\\app.cpp.obj -c C:\\dev\\OpernCv\\lesson3\\src\\app.cpp",
+  "file": "C:/dev/OpernCv/lesson3/src/app.cpp",
+  "output": "C:/dev/OpernCv/lesson3/build/CMakeFiles/app.dir/src/app.cpp.obj"
+}
+]
