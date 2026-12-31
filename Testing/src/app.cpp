@@ -24,7 +24,7 @@ void redrawRectangle(int, void* userData)
 
 int main()
 {
-    draw();
+    // draw();
     // faceDetector();
 
     // RectangleState state;

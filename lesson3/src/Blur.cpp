@@ -51,19 +51,25 @@ int blur()
         for (int x = 1; x < grayscale.cols - 1; x++)
         {
             int sum = 0;
+            int count = 0;
 
             for (int ky = -1; ky <= 1; ky++)
             {
                 for (int kx = -1; kx <= 1; kx++)
                 {
-                    sum += grayscale.at<uchar>(
-                        y + ky,
-                        x + kx
-                    );
+                    int neighborY = y + ky;
+                    int neighborX = x + kx;
+                    if(neighborY >= 0 && neighborY < grayscale.rows &&
+                       neighborX >= 0 && neighborX < grayscale.cols)
+                    {
+                        sum += grayscale.at<uchar>(neighborY, neighborX);
+                        count++;
+                    }
+
                 }
             }
 
-            result.at<uchar>(y, x) = sum / 9;
+            result.at<uchar>(y, x) = sum / count;
         }
     }
 
