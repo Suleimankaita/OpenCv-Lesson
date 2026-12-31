@@ -3,4 +3,6 @@
 
 int blur();
 
+void AllFunc();
+
 #endif

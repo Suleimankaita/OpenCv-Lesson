@@ -4,6 +4,7 @@
 # SOURCES at CMakeLists.txt:16 (file)
 file(GLOB NEW_GLOB LIST_DIRECTORIES true "C:/dev/OpernCv/lesson3/src/*.cpp")
 set(OLD_GLOB
+  "C:/dev/OpernCv/lesson3/src/All.cpp"
   "C:/dev/OpernCv/lesson3/src/Blur.cpp"
   "C:/dev/OpernCv/lesson3/src/app.cpp"
   )
